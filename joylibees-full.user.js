@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Joylibees.
 // @namespace    https://aistudio.google.com/
-// @version      5.1.2
+// @version      5.1.3
 // @description  Joylibees RP Studio
 // @match        https://aistudio.google.com/*
 // @match        *://*.youtube.com/*
@@ -280,7 +280,7 @@
   const GA_WEB_URL = "https://myjoylibees.ai.studio/";
   const GA_WEB_NOTE = "Nhà chính của em Gà iu 🐤";
   const GA_CREATOR_SHEET_URL = "https://docs.google.com/spreadsheets/d/10DQN5ngfzbIThvpbwwLmt-v4dg7nP1PDM92UttJYsQ0/export?format=csv";
-  const APP_VER = "5.1.2";
+  const APP_VER = "5.1.3";
   const GA_UPDATE_SHEET_URL = "https://docs.google.com/spreadsheets/d/10fnAdv5lLwh4oHRu9gGIRbeEkdqiB8sLm-IDVvh-tAE/edit?usp=drivesdk";
 
   const ASSETS = {

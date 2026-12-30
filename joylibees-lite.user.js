@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Joylibees Lite
 // @namespace    https://aistudio.google.com/
-// @version      4.5.8
+// @version      4.5.9
 // @description  Joylibees RP Studio (Lite - Không Theme, Siêu Nhẹ)
 // @match        *://aistudio.google.com/*
 // @match        *://*.youtube.com/*
@@ -515,7 +515,7 @@
   const GA_WEB_URL = "https://myjoylibees.ai.studio/";
   const GA_WEB_NOTE = "Nhà chính của em Gà iu 🐤";
   const GA_CREATOR_SHEET_URL = "https://docs.google.com/spreadsheets/d/10DQN5ngfzbIThvpbwwLmt-v4dg7nP1PDM92UttJYsQ0/export?format=csv";
-  const APP_VER = "4.5.8";
+  const APP_VER = "4.5.9";
   const GA_UPDATE_SHEET_URL = "https://docs.google.com/spreadsheets/d/1QEqaEhkvE4NBNgTNtxL-bKSYlEvOHDzz5X_H0SD32F4/edit?usp=drivesdk";
 
   const CHICK_ICON = "https://files.catbox.moe/8ihp6j.png";

@@ -8,8 +8,8 @@
 // @match        *://youtube.com/*
 // @match        *://*.ai.studio/*
 // @match        *://*.usercontent.goog/*
-// @updateURL    https://raw.githubusercontent.com/babyloeput/joylibees/main/joylibees-lite.user.js
-// @downloadURL  https://raw.githubusercontent.com/babyloeput/joylibees/main/joylibees-lite.user.js
+// @updateURL    https://raw.githubusercontent.com/luvemehaitme/joylibees/main/joylibees-lite.user.js
+// @downloadURL  https://raw.githubusercontent.com/luvemehaitme/joylibees/main/joylibees-lite.user.js
 // @run-at       document-start
 // @grant        GM_getValue
 // @grant        GM_setValue
